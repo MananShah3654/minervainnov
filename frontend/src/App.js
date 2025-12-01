@@ -1,6 +1,7 @@
 import React from 'react';
 import './App.css';
 import Hero from './components/Hero';
+import AboutUs from './components/AboutUs';
 import CaseStudies from './components/CaseStudies';
 import StakeholderTabs from './components/StakeholderTabs';
 import AboutServices from './components/AboutServices';
@@ -16,6 +17,7 @@ function App() {
     <div className="App">
       <Header />
       <Hero />
+      <AboutUs />
       <CaseStudies />
       <StakeholderTabs />
       <AboutServices />

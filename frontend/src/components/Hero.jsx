@@ -81,7 +81,7 @@ const Hero = () => {
       />
 
       {/* Hero Content */}
-      <div className="hero-content relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto pt-20">
+      <div className="hero-content relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto pt-20 pb-32">
         <h1
           className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-8 leading-tight"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
@@ -122,12 +122,12 @@ const Hero = () => {
             );
           })}
         </div>
+      </div>
 
-        {/* Scroll Indicator */}
-        <div className="absolute bottom-12 left-1/2 transform -translate-x-1/2 animate-bounce">
-          <ChevronDown size={40} style={{ color: '#D32F2F' }} />
-          <p className="text-sm mt-2" style={{ color: '#636E72' }}>Scroll to explore</p>
-        </div>
+      {/* Scroll Indicator - Fixed positioning */}
+      <div className="absolute bottom-12 left-1/2 transform -translate-x-1/2 animate-bounce z-20">
+        <ChevronDown size={40} style={{ color: '#D32F2F' }} />
+        <p className="text-sm mt-2" style={{ color: '#636E72' }}>Scroll to explore</p>
       </div>
     </section>
   );
