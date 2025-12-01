@@ -1,0 +1,177 @@
+import React, { useState } from 'react';
+import { Search, Telescope, Lightbulb, Radio, ChevronDown, ChevronUp } from 'lucide-react';
+
+const AboutServices = () => {
+  const [expandedService, setExpandedService] = useState(null);
+
+  const services = [
+    {
+      id: 1,
+      icon: Search,
+      title: 'IP/Tech Landscape',
+      subtitle: 'Know exactly what\'s been claimed—and what\'s still open.',
+      description:
+        'Comprehensive patent analysis that reveals white space opportunities and competitor strategies. We map the competitive IP landscape so you can innovate with confidence and avoid costly conflicts.',
+      color: '#FF5722',
+    },
+    {
+      id: 2,
+      icon: Telescope,
+      title: 'Horizon Scanning',
+      subtitle: 'See what\'s coming before your competitors do.',
+      description:
+        'Early warning system for emerging trends, technologies, and market shifts. We monitor signals from research papers, startups, patent filings, and consumer behavior to give you a 12-18 month advantage.',
+      color: '#1E88E5',
+    },
+    {
+      id: 3,
+      icon: Lightbulb,
+      title: 'Capability Scouting',
+      subtitle: 'Find the partners and tech you need to win.',
+      description:
+        'Strategic matchmaking between your needs and available solutions. We identify suppliers, technologies, and partnership opportunities that can accelerate your roadmap and reduce time-to-market.',
+      color: '#06D6A0',
+    },
+    {
+      id: 4,
+      icon: Radio,
+      title: 'Market Signal Monitoring',
+      subtitle: 'Real-time intelligence on what consumers actually want.',
+      description:
+        'Continuous tracking of consumer preferences, competitor moves, and market dynamics. We turn social listening, review analysis, and trend data into actionable product and marketing strategies.',
+      color: '#FFD93D',
+    },
+  ];
+
+  const whyChooseUs = [
+    {
+      title: 'Speed without Compromise',
+      description: 'Days, not months. Without sacrificing depth or accuracy.',
+      icon: '⚡',
+    },
+    {
+      title: 'Decision-Ready, Not Data Dumps',
+      description: 'Insights you can act on immediately, not 500-page reports.',
+      icon: '🎯',
+    },
+    {
+      title: 'We Speak Your Language',
+      description: 'No jargon. No fluff. Just clear answers to your real questions.',
+      icon: '💬',
+    },
+  ];
+
+  return (
+    <section id="services" className="py-24 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#F8F9FA' }}>
+      <div className="max-w-7xl mx-auto">
+        {/* Positioning Statement */}
+        <div className="text-center mb-20">
+          <blockquote
+            className="text-3xl sm:text-4xl font-bold leading-tight mb-8"
+            style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
+          >
+            "We don't do market research. We help FMCG leaders make faster, smarter decisions in a world that{' '}
+            <span style={{ color: '#FF5722' }}>won't wait</span>."
+          </blockquote>
+        </div>
+
+        {/* Why Choose Us */}
+        <h2
+          className="text-4xl sm:text-5xl font-bold text-center mb-16"
+          style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
+        >
+          Why teams <span style={{ color: '#06D6A0' }}>choose us</span>
+        </h2>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+          {whyChooseUs.map((item, index) => (
+            <div
+              key={index}
+              className="bg-white rounded-3xl p-8 hover:shadow-xl transition-shadow"
+              style={{ border: '2px solid #E8E8E8' }}
+            >
+              <div className="text-5xl mb-4">{item.icon}</div>
+              <h3
+                className="text-2xl font-bold mb-3"
+                style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
+              >
+                {item.title}
+              </h3>
+              <p className="text-lg" style={{ color: '#636E72' }}>
+                {item.description}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        {/* Services */}
+        <h2
+          className="text-4xl sm:text-5xl font-bold text-center mb-16"
+          style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
+        >
+          What we <span style={{ color: '#FF5722' }}>do</span>
+        </h2>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {services.map((service) => {
+            const Icon = service.icon;
+            const isExpanded = expandedService === service.id;
+
+            return (
+              <div
+                key={service.id}
+                className="bg-white rounded-3xl overflow-hidden cursor-pointer transition-all hover:shadow-xl"
+                onClick={() => setExpandedService(isExpanded ? null : service.id)}
+                style={{
+                  border: isExpanded ? `3px solid ${service.color}` : '2px solid #E8E8E8',
+                }}
+              >
+                <div className="p-8">
+                  <div className="flex items-start justify-between">
+                    <div className="flex items-start gap-4 flex-1">
+                      <div
+                        className="p-3 rounded-2xl"
+                        style={{ backgroundColor: `${service.color}20` }}
+                      >
+                        <Icon size={28} style={{ color: service.color }} />
+                      </div>
+                      <div className="flex-1">
+                        <h3
+                          className="text-2xl font-bold mb-2"
+                          style={{ color: service.color, fontFamily: 'Space Grotesk' }}
+                        >
+                          {service.title}
+                        </h3>
+                        <p className="text-base" style={{ color: '#636E72' }}>
+                          {service.subtitle}
+                        </p>
+                      </div>
+                    </div>
+                    <div className="ml-4">
+                      {isExpanded ? (
+                        <ChevronUp size={24} style={{ color: service.color }} />
+                      ) : (
+                        <ChevronDown size={24} style={{ color: '#636E72' }} />
+                      )}
+                    </div>
+                  </div>
+
+                  {/* Expanded content */}
+                  {isExpanded && (
+                    <div className="mt-6 pt-6 border-t-2" style={{ borderColor: `${service.color}30` }}>
+                      <p className="text-lg leading-relaxed" style={{ color: '#2D3436' }}>
+                        {service.description}
+                      </p>
+                    </div>
+                  )}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default AboutServices;
