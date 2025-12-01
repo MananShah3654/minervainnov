@@ -18,7 +18,7 @@ const AboutServices = () => {
       id: 2,
       icon: Telescope,
       title: 'Horizon Scanning',
-      subtitle: 'See what\'s coming before your competitors do.',
+      subtitle: 'See what is coming before your competitors do.',
       description:
         'Early warning system for emerging trends, technologies, and market shifts. We monitor signals from research papers, startups, patent filings, and consumer behavior to give you a 12-18 month advantage.',
       color: '#1E88E5',
