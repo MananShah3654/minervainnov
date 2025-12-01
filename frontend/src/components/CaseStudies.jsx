@@ -51,7 +51,7 @@ const CaseStudies = () => {
         },
         {
           title: 'What Changed',
-          content: 'Marketing now launches with confidence, not guesswork. They've cut concept-to-launch time by 40%.',
+          content: 'Marketing now launches with confidence, not guesswork. They have cut concept-to-launch time by 40%.',
         },
       ],
     },
