@@ -10,7 +10,7 @@ const StakeholderTabs = () => {
       id: 'rd',
       label: "If you're an R&D Head",
       icon: Users,
-      pain: '"I\'m supposed to innovate AND protect our IP AND keep up with what competitors are doing. With the same team. And half the budget."',
+      pain: '\"I am supposed to innovate AND protect our IP AND keep up with what competitors are doing. With the same team. And half the budget.\"',
       solution:
         "We become your extended intelligence team. You tell us what keeps you up at night, and we deliver focused, actionable intelligence in days, not months. No 200-page reports. Just clear answers.\n\nYou walk into leadership meetings armed with confidence, not anxiety.",
       color: '#FF5722',
