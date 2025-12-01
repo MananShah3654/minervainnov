@@ -15,7 +15,7 @@ const CaseStudies = () => {
       slides: [
         {
           title: 'The Problem',
-          content: 'A Global R&D Director was facing competitive threats from three emerging players. She needed to understand their patent strategies—fast. Traditional research would take months.',
+          content: 'A Global R&D Director was facing competitive threats from three emerging players. She needed to understand their patent strategies - fast. Traditional research would take months.',
         },
         {
           title: 'Our Approach',
