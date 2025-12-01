@@ -8,13 +8,13 @@ const Testimonials = () => {
 
   const testimonials = [
     {
-      quote: "Minnerva doesn't do fluff. They give me exactly what I need to make decisions. Fast.",
+      quote: "Minnerva does not do fluff. They give me exactly what I need to make decisions. Fast.",
       name: 'Sarah Chen',
       role: 'Global R&D Director',
       industry: 'Oral Care',
       initial: 'S',
       fullStory:
-        "Before working with Minnerva, I was drowning in vendor pitches and 300-page reports. Now I get exactly what I need in days. They've become an extension of my team. I can't imagine going back to the old way.",
+        "Before working with Minnerva, I was drowning in vendor pitches and 300-page reports. Now I get exactly what I need in days. They have become an extension of my team. I cannot imagine going back to the old way.",
     },
     {
       quote: "Finally, a research partner that gets that I do not have 3 months to wait for insights.",
@@ -23,16 +23,16 @@ const Testimonials = () => {
       industry: 'Personal Care',
       initial: 'M',
       fullStory:
-        "Speed is everything in our industry. Minnerva delivers insights in the timeframe we actually need them. They've helped us beat competitors to market twice in the past year.",
+        "Speed is everything in our industry. Minnerva delivers insights in the timeframe we actually need them. They have helped us beat competitors to market twice in the past year.",
     },
     {
-      quote: "They turned my gut feeling into a $50M product line. That's the definition of ROI.",
+      quote: "They turned my gut feeling into a $50M product line. That is the definition of ROI.",
       name: 'Emma Thompson',
       role: 'Chief Marketing Officer',
       industry: 'Laundry Care',
       initial: 'E',
       fullStory:
-        "I had a hunch about a market opportunity, but leadership needed proof. Minnerva validated the concept with hard data in 6 weeks. The product launched and exceeded all projections. Best money we've ever spent.",
+        "I had a hunch about a market opportunity, but leadership needed proof. Minnerva validated the concept with hard data in 6 weeks. The product launched and exceeded all projections. Best money we have ever spent.",
     },
     {
       quote: 'Speed + accuracy + zero BS. That\'s why we keep coming back.',
@@ -41,10 +41,10 @@ const Testimonials = () => {
       industry: 'Dishwash Products',
       initial: 'D',
       fullStory:
-        "In 3 years of working with Minnerva, they've never missed a deadline or delivered subpar work. They're the only research partner I trust completely.",
+        "In 3 years of working with Minnerva, they have never missed a deadline or delivered subpar work. They're the only research partner I trust completely.",
     },
     {
-      quote: "Best investment we've made. They've saved us from at least 2 costly mistakes.",
+      quote: "Best investment we have made. They have saved us from at least 2 costly mistakes.",
       name: 'Lisa Patel',
       role: 'R&D Manager',
       industry: 'Home Care',
@@ -71,13 +71,13 @@ const Testimonials = () => {
         "Getting budget approval used to be a nightmare. Now Minnerva gives me the narrative and data I need to make compelling cases. My success rate has tripled.",
     },
     {
-      quote: "In 5 years, I've never had to ask them to redo work. First time, every time.",
+      quote: "In 5 years, I have never had to ask them to redo work. First time, every time.",
       name: 'Robert Chang',
       role: 'Head of Strategy',
       industry: 'FMCG Conglomerate',
       initial: 'R',
       fullStory:
-        "The quality consistency is remarkable. Whether it's a small project or a major strategic initiative, they nail it on the first pass. That's professionalism.",
+        "The quality consistency is remarkable. Whether it's a small project or a major strategic initiative, they nail it on the first pass. That is professionalism.",
     },
     {
       quote: 'They anticipated a competitive threat before we even knew it existed. That\'s foresight.',
@@ -104,10 +104,10 @@ const Testimonials = () => {
       industry: 'Personal Care',
       initial: 'N',
       fullStory:
-        "We've had a competitive advantage for 2 years now, and it's largely thanks to the intelligence Minnerva provides. They help us stay three steps ahead.",
+        "We have had a competitive advantage for 2 years now, and it's largely thanks to the intelligence Minnerva provides. They help us stay three steps ahead.",
     },
     {
-      quote: "As a smaller player, we can't afford mistakes. Minnerva helps us punch above our weight.",
+      quote: "As a smaller player, we cannot afford mistakes. Minnerva helps us punch above our weight.",
       name: 'Carlos Mendez',
       role: 'CEO',
       industry: 'Home Care Startup',
@@ -170,7 +170,7 @@ const Testimonials = () => {
         "Minnerva identified a sustainability trend before it hit mainstream. We had a product ready when demand exploded. That first-mover advantage made our year.",
     },
     {
-      quote: "Minnerva doesn't do corporate speak. They talk like real humans with real answers.",
+      quote: "Minnerva does not do corporate speak. They talk like real humans with real answers.",
       name: 'Daniel Foster',
       role: 'CEO',
       industry: 'Oral Care Innovator',
