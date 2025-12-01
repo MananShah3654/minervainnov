@@ -20,9 +20,9 @@ const StakeholderTabs = () => {
       id: 'marketing',
       label: "If you're in Marketing",
       icon: TrendingUp,
-      pain: '"I need to prove this product will work before we spend millions. But market research takes forever and costs a fortune."',
+      pain: '\"I need to prove this product will work before we spend millions. But market research takes forever and costs a fortune.\"',
       solution:
-        "We give you the consumer insights and competitive intelligence you need to build an unbeatable business case. Fast. Affordable. Actionable.\n\nYou'll walk into that budget meeting with data that says 'yes' loud and clear.",
+        'We give you the consumer insights and competitive intelligence you need to build an unbeatable business case. Fast. Affordable. Actionable.\\n\\nYou will walk into that budget meeting with data that says \"yes\" loud and clear.',
       color: '#1E88E5',
       image: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80',
     },
