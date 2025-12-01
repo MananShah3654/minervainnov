@@ -71,7 +71,7 @@ const AboutServices = () => {
             style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
           >
             "We don't do market research. We help FMCG leaders make faster, smarter decisions in a world that{' '}
-            <span style={{ color: '#FF5722' }}>won't wait</span>."
+            <span style={{ color: '#FF5722' }}>will not wait</span>.\"
           </blockquote>
         </div>
 
