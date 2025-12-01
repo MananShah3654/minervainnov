@@ -8,10 +8,11 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Brand */}
           <div>
-            <div className="font-bold text-2xl mb-4" style={{ fontFamily: 'Space Grotesk' }}>
-              <span style={{ color: '#FF5722' }}>Insights</span>
-              <span style={{ color: '#06D6A0' }}>Unleashed</span>
-            </div>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_research-unleashed/artifacts/za8222x0_logo_minnerva.png" 
+              alt="Minnerva Innov" 
+              className="h-12 mb-4 brightness-0 invert"
+            />
             <p className="text-base opacity-80">
               Fast, focused intelligence for FMCG leaders who don't have time to wait.
             </p>
@@ -55,21 +56,21 @@ const Footer = () => {
               <a
                 href="#"
                 className="p-3 rounded-full hover:scale-110 transition-transform"
-                style={{ backgroundColor: '#FF5722' }}
+                style={{ backgroundColor: '#D32F2F' }}
               >
                 <Linkedin size={20} />
               </a>
               <a
                 href="#"
                 className="p-3 rounded-full hover:scale-110 transition-transform"
-                style={{ backgroundColor: '#1E88E5' }}
+                style={{ backgroundColor: '#EF5350' }}
               >
                 <Twitter size={20} />
               </a>
               <a
                 href="#"
                 className="p-3 rounded-full hover:scale-110 transition-transform"
-                style={{ backgroundColor: '#06D6A0' }}
+                style={{ backgroundColor: '#FFB74D' }}
               >
                 <Mail size={20} />
               </a>
@@ -78,7 +79,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/20 text-center opacity-80">
-          <p>&copy; 2025 Insights Unleashed. Built for leaders who move fast.</p>
+          <p>&copy; 2025 Minnerva Innov. Built for leaders who move fast.</p>
         </div>
       </div>
     </footer>

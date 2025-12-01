@@ -1,22 +1,19 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 
 const TheDifference = () => {
   const [sliderPosition, setSliderPosition] = useState(50);
-  const containerRef = useRef(null);
 
   const handleMouseMove = (e) => {
-    if (containerRef.current) {
-      const rect = containerRef.current.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const percentage = (x / rect.width) * 100;
-      setSliderPosition(Math.max(0, Math.min(100, percentage)));
-    }
+    const rect = e.currentTarget.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const percentage = (x / rect.width) * 100;
+    setSliderPosition(Math.max(0, Math.min(100, percentage)));
   };
 
   const handleTouchMove = (e) => {
-    if (containerRef.current && e.touches[0]) {
-      const rect = containerRef.current.getBoundingClientRect();
+    if (e.touches[0]) {
+      const rect = e.currentTarget.getBoundingClientRect();
       const x = e.touches[0].clientX - rect.left;
       const percentage = (x / rect.width) * 100;
       setSliderPosition(Math.max(0, Math.min(100, percentage)));
@@ -36,7 +33,7 @@ const TheDifference = () => {
           className="text-4xl sm:text-5xl font-bold text-center mb-6"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          The <span style={{ color: '#FF5722' }}>Minnerva</span> difference
+          The <span style={{ color: '#D32F2F' }}>Minnerva</span> difference
         </h2>
         <p className="text-center text-2xl mb-16" style={{ color: '#636E72' }}>
           Less noise. More signal. Way faster.
@@ -44,7 +41,6 @@ const TheDifference = () => {
 
         {/* Before/After Slider */}
         <div
-          ref={containerRef}
           className="relative w-full max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl cursor-ew-resize"
           style={{ height: '500px' }}
           onMouseMove={handleMouseMove}
@@ -78,7 +74,7 @@ const TheDifference = () => {
           {/* Minnerva Way (Right Side) */}
           <div
             className="absolute inset-0 flex flex-col items-center justify-center p-12"
-            style={{ backgroundColor: '#06D6A0' }}
+            style={{ backgroundColor: '#D32F2F' }}
           >
             <h3 className="text-4xl font-bold mb-8 text-white" style={{ fontFamily: 'Space Grotesk' }}>
               Minnerva Way

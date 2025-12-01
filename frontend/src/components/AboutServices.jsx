@@ -12,7 +12,7 @@ const AboutServices = () => {
       subtitle: 'Know exactly what has been claimed - and what is still open.',
       description:
         'Comprehensive patent analysis that reveals white space opportunities and competitor strategies. We map the competitive IP landscape so you can innovate with confidence and avoid costly conflicts.',
-      color: '#FF5722',
+      color: '#D32F2F',
     },
     {
       id: 2,
@@ -21,7 +21,7 @@ const AboutServices = () => {
       subtitle: 'See what is coming before your competitors do.',
       description:
         'Early warning system for emerging trends, technologies, and market shifts. We monitor signals from research papers, startups, patent filings, and consumer behavior to give you a 12-18 month advantage.',
-      color: '#1E88E5',
+      color: '#EF5350',
     },
     {
       id: 3,
@@ -30,7 +30,7 @@ const AboutServices = () => {
       subtitle: 'Find the partners and tech you need to win.',
       description:
         'Strategic matchmaking between your needs and available solutions. We identify suppliers, technologies, and partnership opportunities that can accelerate your roadmap and reduce time-to-market.',
-      color: '#06D6A0',
+      color: '#FFB74D',
     },
     {
       id: 4,
@@ -39,7 +39,7 @@ const AboutServices = () => {
       subtitle: 'Real-time intelligence on what consumers actually want.',
       description:
         'Continuous tracking of consumer preferences, competitor moves, and market dynamics. We turn social listening, review analysis, and trend data into actionable product and marketing strategies.',
-      color: '#FFD93D',
+      color: '#B71C1C',
     },
   ];
 
@@ -47,22 +47,22 @@ const AboutServices = () => {
     {
       title: 'Speed without Compromise',
       description: 'Days, not months. Without sacrificing depth or accuracy.',
-      icon: '⚡',
+      color: '#D32F2F',
     },
     {
       title: 'Decision-Ready, Not Data Dumps',
       description: 'Insights you can act on immediately, not 500-page reports.',
-      icon: '🎯',
+      color: '#EF5350',
     },
     {
       title: 'We Speak Your Language',
       description: 'No jargon. No fluff. Just clear answers to your real questions.',
-      icon: '💬',
+      color: '#FFB74D',
     },
   ];
 
   return (
-    <section id="services" className="py-24 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#F8F9FA' }}>
+    <section id="services" className="py-24 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#FFF9F5' }}>
       <div className="max-w-7xl mx-auto">
         {/* Positioning Statement */}
         <div className="text-center mb-20">
@@ -71,7 +71,7 @@ const AboutServices = () => {
             style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
           >
             "We don't do market research. We help FMCG leaders make faster, smarter decisions in a world that{' '}
-            <span style={{ color: '#FF5722' }}>will not wait</span>.\"
+            <span style={{ color: '#D32F2F' }}>will not wait</span>."
           </blockquote>
         </div>
 
@@ -80,17 +80,22 @@ const AboutServices = () => {
           className="text-4xl sm:text-5xl font-bold text-center mb-16"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          Why teams <span style={{ color: '#06D6A0' }}>choose us</span>
+          Why teams <span style={{ color: '#D32F2F' }}>choose us</span>
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
           {whyChooseUs.map((item, index) => (
             <div
               key={index}
-              className="bg-white rounded-3xl p-8 hover:shadow-xl transition-shadow"
-              style={{ border: '2px solid #E8E8E8' }}
+              className="bg-white rounded-3xl p-8 hover:shadow-xl transition-all hover:-translate-y-2"
+              style={{ border: `3px solid ${item.color}` }}
             >
-              <div className="text-5xl mb-4">{item.icon}</div>
+              <div 
+                className="w-12 h-12 rounded-full mb-4 flex items-center justify-center"
+                style={{ backgroundColor: `${item.color}20` }}
+              >
+                <div className="w-6 h-6 rounded-full" style={{ backgroundColor: item.color }} />
+              </div>
               <h3
                 className="text-2xl font-bold mb-3"
                 style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
@@ -109,7 +114,7 @@ const AboutServices = () => {
           className="text-4xl sm:text-5xl font-bold text-center mb-16"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          What we <span style={{ color: '#FF5722' }}>do</span>
+          What we <span style={{ color: '#D32F2F' }}>do</span>
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
