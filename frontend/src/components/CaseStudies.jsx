@@ -33,7 +33,7 @@ const CaseStudies = () => {
     },
     {
       id: 2,
-      title: 'How a Marketing VP turned "maybe" into "must-have" in 6 weeks',
+      title: 'How a Marketing VP turned \"maybe\" into \"must-have\" in 6 weeks',
       color: '#1E88E5',
       collageBg: '#06D6A0',
       slides: [
