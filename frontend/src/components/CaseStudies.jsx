@@ -10,8 +10,9 @@ const CaseStudies = () => {
     {
       id: 1,
       title: 'What happens when a No-nonsense Global Director needs to protect her turf (with speed)?',
-      color: '#FF5722',
-      collageBg: '#FFD93D',
+      color: '#D32F2F',
+      collageBg: '#FFB74D',
+      rotation: -8,
       slides: [
         {
           title: 'The Problem',
@@ -34,8 +35,9 @@ const CaseStudies = () => {
     {
       id: 2,
       title: 'How a Marketing VP turned \"maybe\" into \"must-have\" in 6 weeks',
-      color: '#1E88E5',
-      collageBg: '#06D6A0',
+      color: '#EF5350',
+      collageBg: '#FFB74D',
+      rotation: 5,
       slides: [
         {
           title: 'The Problem',
@@ -58,8 +60,9 @@ const CaseStudies = () => {
     {
       id: 3,
       title: 'When speed is survival: How we helped a CEO move from insight to action in 72 hours',
-      color: '#06D6A0',
-      collageBg: '#FF5722',
+      color: '#B71C1C',
+      collageBg: '#FFB74D',
+      rotation: -6,
       slides: [
         {
           title: 'The Problem',
@@ -112,44 +115,96 @@ const CaseStudies = () => {
   };
 
   return (
-    <section id="case-studies" className="py-24 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: '#F8F9FA' }}>
-      <div className="max-w-7xl mx-auto">
+    <section id="case-studies" className="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden" style={{ backgroundColor: '#FFFFFF' }}>
+      {/* Background collage elements */}
+      <div
+        className="collage-block"
+        style={{
+          width: '250px',
+          height: '200px',
+          backgroundColor: '#FFF3E0',
+          top: '10%',
+          right: '5%',
+          transform: 'rotate(15deg)',
+          opacity: 0.4,
+        }}
+      />
+
+      <div className="max-w-7xl mx-auto relative z-10">
         <h2
           className="text-4xl sm:text-5xl font-bold text-center mb-16"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          Stories that <span style={{ color: '#FF5722' }}>matter</span>
+          Stories that <span style={{ color: '#D32F2F' }}>matter</span>
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {/* Innocent-style collage grid */}
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
           {caseStudies.map((study, index) => (
             <div
               key={study.id}
-              className="relative card-interactive bg-white rounded-3xl p-8 overflow-hidden cursor-pointer"
-              onClick={() => {
-                setSelectedCase(study);
-                setCurrentSlide(0);
+              className={`relative ${
+                index === 1 ? 'md:col-span-5 md:row-span-2' : 'md:col-span-7'
+              }`}
+              style={{
+                transform: `rotate(${study.rotation}deg)`,
+                transition: 'transform 0.3s ease',
               }}
-              style={{ minHeight: '320px' }}
+              onMouseEnter={(e) => (e.currentTarget.style.transform = 'rotate(0deg) scale(1.02)')}
+              onMouseLeave={(e) => (e.currentTarget.style.transform = `rotate(${study.rotation}deg)`)}
             >
-              {/* Collage element */}
               <div
-                className="absolute top-0 right-0 w-32 h-32 rounded-bl-full opacity-20"
-                style={{ backgroundColor: study.collageBg }}
-              />
-
-              <h3
-                className="text-xl font-bold mb-4 leading-tight relative z-10"
-                style={{ color: study.color, fontFamily: 'Space Grotesk' }}
+                className="card-interactive bg-white rounded-3xl p-8 overflow-hidden cursor-pointer relative"
+                onClick={() => {
+                  setSelectedCase(study);
+                  setCurrentSlide(0);
+                }}
+                style={{ 
+                  minHeight: index === 1 ? '420px' : '320px',
+                  border: `4px solid ${study.collageBg}`,
+                }}
               >
-                {study.title}
-              </h3>
+                {/* Collage background blocks - Innocent style */}
+                <div
+                  className="absolute -top-10 -right-10 w-40 h-40 rounded-full"
+                  style={{ backgroundColor: study.collageBg, opacity: 0.3 }}
+                />
+                <div
+                  className="absolute bottom-0 left-0 w-32 h-32 rounded-tr-full"
+                  style={{ backgroundColor: study.color, opacity: 0.1 }}
+                />
 
-              <div
-                className="mt-6 inline-flex items-center font-semibold transition-transform group-hover:translate-x-2"
-                style={{ color: study.color }}
-              >
-                Click to read the full story →
+                {/* Playful text blocks */}
+                <div
+                  className="absolute top-4 right-4 px-3 py-1 rounded-full text-xs font-bold"
+                  style={{ backgroundColor: study.collageBg, color: '#2D3436' }}
+                >
+                  CASE STUDY
+                </div>
+
+                <h3
+                  className="text-xl font-bold mb-4 leading-tight relative z-10"
+                  style={{ color: study.color, fontFamily: 'Space Grotesk' }}
+                >
+                  {study.title}
+                </h3>
+
+                {/* Fun arrow indicator */}
+                <div className="mt-6 relative z-10">
+                  <div
+                    className="inline-flex items-center gap-2 font-semibold group"
+                    style={{ color: study.color }}
+                  >
+                    <span>Click to read the full story</span>
+                    <span className="group-hover:translate-x-2 transition-transform">→</span>
+                  </div>
+                </div>
+
+                {/* Decorative elements */}
+                <div
+                  className="absolute bottom-4 right-4 w-16 h-16 rounded-full opacity-20"
+                  style={{ backgroundColor: study.color }}
+                />
               </div>
             </div>
           ))}
