@@ -31,7 +31,7 @@ const Header = () => {
           {/* Logo */}
           <a href="#hero" className="flex items-center">
             <img 
-              src="https://customer-assets.emergentagent.com/job_research-unleashed/artifacts/za8222x0_logo_minnerva.png" 
+              src="https://customer-assets.emergentagent.com/job_research-unleashed/artifacts/7yp7ujig_logo_minnerva.png" 
               alt="Minnerva Innov" 
               className="h-12"
             />
