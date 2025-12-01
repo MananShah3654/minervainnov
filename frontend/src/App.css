@@ -70,20 +70,21 @@ html {
 .collage-block {
   position: absolute;
   border-radius: 20px;
-  opacity: 0.9;
-  z-index: -1;
+  opacity: 0.15;
+  z-index: 1;
 }
 
-/* Anti-corporate color palette */
+/* Logo-aligned color palette - Red focused */
 :root {
-  --color-primary: #FF5722;
-  --color-secondary: #06D6A0;
-  --color-accent: #FFD93D;
-  --color-blue-bold: #1E88E5;
+  --color-primary: #D32F2F;
+  --color-primary-light: #EF5350;
+  --color-primary-dark: #B71C1C;
+  --color-secondary: #FFB74D;
+  --color-accent: #FFF3E0;
   --color-text: #2D3436;
   --color-text-light: #636E72;
   --color-bg: #FFFFFF;
-  --color-bg-light: #F8F9FA;
+  --color-bg-light: #FFF9F5;
 }
 
 /* Parallax container */
@@ -94,6 +95,6 @@ html {
 
 /* Selection styling */
 ::selection {
-  background-color: var(--color-accent);
+  background-color: var(--color-secondary);
   color: var(--color-text);
 }

@@ -1,9 +1,7 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect } from 'react';
 import { Sparkles, Zap, TrendingUp, ChevronDown } from 'lucide-react';
 
 const Hero = () => {
-  const videoRef = useRef(null);
-
   useEffect(() => {
     // Parallax effect
     const handleScroll = () => {
@@ -22,91 +20,75 @@ const Hero = () => {
     {
       label: 'INNOVATE',
       icon: Sparkles,
-      color: '#06D6A0',
+      color: '#D32F2F',
       subtitle: 'Stay ahead with cutting-edge insights',
       href: '#innovate',
     },
     {
       label: 'DIFFERENTIATE',
       icon: TrendingUp,
-      color: '#1E88E5',
+      color: '#EF5350',
       subtitle: 'Stand out in crowded markets',
       href: '#differentiate',
     },
     {
       label: 'MOVE FAST',
       icon: Zap,
-      color: '#FF5722',
+      color: '#B71C1C',
       subtitle: 'Beat competition to market',
       href: '#move-fast',
     },
   ];
 
   return (
-    <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Video Background Placeholder */}
-      <div className="absolute inset-0 z-0">
-        <div
-          className="w-full h-full"
-          style={{
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-            opacity: 0.15,
-          }}
-        />
-        <video
-          ref={videoRef}
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="absolute inset-0 w-full h-full object-cover opacity-20"
-          style={{ filter: 'blur(2px)' }}
-        >
-          {/* Placeholder - user will upload video */}
-          <source src="" type="video/mp4" />
-        </video>
-        {/* Overlay gradient */}
-        <div
-          className="absolute inset-0"
-          style={{
-            background: 'linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%)',
-          }}
-        />
-      </div>
-
-      {/* Collage elements (Innocent style) */}
+    <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden" style={{ backgroundColor: '#FFF9F5' }}>
+      {/* Collage elements (Innocent style) - more prominent */}
+      <div
+        className="collage-block"
+        style={{
+          width: '400px',
+          height: '300px',
+          backgroundColor: '#FFB74D',
+          top: '15%',
+          left: '8%',
+          transform: 'rotate(-15deg)',
+          opacity: 0.2,
+        }}
+      />
       <div
         className="collage-block"
         style={{
           width: '300px',
-          height: '200px',
-          backgroundColor: '#FFD93D',
-          top: '10%',
-          left: '5%',
-          transform: 'rotate(-12deg)',
+          height: '350px',
+          backgroundColor: '#EF5350',
+          bottom: '10%',
+          right: '10%',
+          transform: 'rotate(12deg)',
+          opacity: 0.15,
         }}
       />
       <div
         className="collage-block"
         style={{
           width: '200px',
-          height: '250px',
-          backgroundColor: '#06D6A0',
-          bottom: '15%',
-          right: '8%',
-          transform: 'rotate(8deg)',
+          height: '200px',
+          backgroundColor: '#D32F2F',
+          top: '40%',
+          right: '5%',
+          transform: 'rotate(-8deg)',
+          opacity: 0.1,
         }}
       />
 
       {/* Hero Content */}
-      <div className="hero-content relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+      <div className="hero-content relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto pt-20">
         <h1
           className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-8 leading-tight"
-          style={{ color: '#FFFFFF', fontFamily: 'Space Grotesk' }}
+          style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
           You discovered us for a reason.
           <br />
-          <span style={{ color: '#FFD93D' }}>Which one is it?</span>
+          <span style={{ color: '#D32F2F' }}>Which one is it?</span>
         </h1>
 
         {/* CTA Buttons */}
@@ -143,8 +125,8 @@ const Hero = () => {
 
         {/* Scroll Indicator */}
         <div className="absolute bottom-12 left-1/2 transform -translate-x-1/2 animate-bounce">
-          <ChevronDown size={40} style={{ color: '#FFFFFF' }} />
-          <p className="text-white text-sm mt-2">Scroll to explore</p>
+          <ChevronDown size={40} style={{ color: '#D32F2F' }} />
+          <p className="text-sm mt-2" style={{ color: '#636E72' }}>Scroll to explore</p>
         </div>
       </div>
     </section>

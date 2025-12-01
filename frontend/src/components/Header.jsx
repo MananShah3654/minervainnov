@@ -23,17 +23,18 @@ const Header = () => {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-white shadow-md py-3' : 'bg-transparent py-5'
+        isScrolled ? 'bg-white shadow-md py-3' : 'bg-white/95 backdrop-blur-sm py-4'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <a href="#hero" className="flex items-center space-x-2">
-            <div className="font-bold text-2xl" style={{ fontFamily: 'Space Grotesk' }}>
-              <span style={{ color: '#FF5722' }}>Insights</span>
-              <span style={{ color: '#06D6A0' }}>Unleashed</span>
-            </div>
+          <a href="#hero" className="flex items-center">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_research-unleashed/artifacts/za8222x0_logo_minnerva.png" 
+              alt="Minnerva Innov" 
+              className="h-12"
+            />
           </a>
 
           {/* Desktop Navigation */}
@@ -43,16 +44,16 @@ const Header = () => {
                 key={item.href}
                 href={item.href}
                 className="text-base font-medium hover:opacity-70 transition-opacity"
-                style={{ color: isScrolled ? '#2D3436' : '#FFFFFF' }}
+                style={{ color: '#2D3436' }}
               >
                 {item.label}
               </a>
             ))}
             <a
               href="#demo"
-              className="px-6 py-2 rounded-full font-semibold transition-all"
+              className="px-6 py-2 rounded-full font-semibold transition-all hover:scale-105"
               style={{
-                backgroundColor: '#FF5722',
+                backgroundColor: '#D32F2F',
                 color: '#FFFFFF',
               }}
             >
@@ -64,7 +65,7 @@ const Header = () => {
           <button
             className="md:hidden p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            style={{ color: isScrolled ? '#2D3436' : '#FFFFFF' }}
+            style={{ color: '#2D3436' }}
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -88,7 +89,7 @@ const Header = () => {
               href="#demo"
               className="block text-center px-6 py-2 rounded-full font-semibold"
               style={{
-                backgroundColor: '#FF5722',
+                backgroundColor: '#D32F2F',
                 color: '#FFFFFF',
               }}
               onClick={() => setIsMobileMenuOpen(false)}
