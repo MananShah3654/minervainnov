@@ -59,7 +59,7 @@ const Testimonials = () => {
       industry: 'Personal Care',
       initial: 'J',
       fullStory:
-        "They understand our business so well that I don't have to explain context every time. They anticipate our needs and deliver solutions before we even ask.",
+        "They understand our business so well that I do not have to explain context every time. They anticipate our needs and deliver solutions before we even ask.",
     },
     {
       quote: 'They don\'t just give me data. They give me the story I need to sell my ideas internally.',
