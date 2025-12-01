@@ -9,7 +9,7 @@ const AboutServices = () => {
       id: 1,
       icon: Search,
       title: 'IP/Tech Landscape',
-      subtitle: 'Know exactly what\'s been claimed—and what\'s still open.',
+      subtitle: 'Know exactly what has been claimed - and what is still open.',
       description:
         'Comprehensive patent analysis that reveals white space opportunities and competitor strategies. We map the competitive IP landscape so you can innovate with confidence and avoid costly conflicts.',
       color: '#FF5722',
