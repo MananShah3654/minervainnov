@@ -36,8 +36,8 @@ const Contact = () => {
       <div
         className="absolute inset-0 z-0"
         style={{
-          background: 'linear-gradient(135deg, #FF5722 0%, #FF8A50 50%, #FFB74D 100%)',
-          opacity: 0.1,
+          background: 'linear-gradient(135deg, #D32F2F 0%, #EF5350 50%, #FFB74D 100%)',
+          opacity: 0.08,
         }}
       />
 
@@ -46,7 +46,7 @@ const Contact = () => {
           className="text-4xl sm:text-5xl font-bold text-center mb-6"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          Let's talk about your <span style={{ color: '#FF5722' }}>2026 roadmap</span>.
+          Let's talk about your <span style={{ color: '#D32F2F' }}>2026 roadmap</span>.
         </h2>
         <p className="text-center text-xl mb-16" style={{ color: '#636E72' }}>
           No sales pitch. Just a conversation about what's keeping you up at night.
@@ -76,7 +76,7 @@ const Contact = () => {
                     required
                     className="w-full px-4 py-3 rounded-xl border-2 bg-white focus:outline-none transition-colors"
                     style={{ borderColor: '#E8E8E8' }}
-                    onFocus={(e) => (e.target.style.borderColor = '#FF5722')}
+                    onFocus={(e) => (e.target.style.borderColor = '#D32F2F')}
                     onBlur={(e) => (e.target.style.borderColor = '#E8E8E8')}
                   />
                 </div>
@@ -93,7 +93,7 @@ const Contact = () => {
                     required
                     className="w-full px-4 py-3 rounded-xl border-2 bg-white focus:outline-none transition-colors"
                     style={{ borderColor: '#E8E8E8' }}
-                    onFocus={(e) => (e.target.style.borderColor = '#FF5722')}
+                    onFocus={(e) => (e.target.style.borderColor = '#D32F2F')}
                     onBlur={(e) => (e.target.style.borderColor = '#E8E8E8')}
                   />
                 </div>
@@ -110,7 +110,7 @@ const Contact = () => {
                     required
                     className="w-full px-4 py-3 rounded-xl border-2 bg-white focus:outline-none transition-colors"
                     style={{ borderColor: '#E8E8E8' }}
-                    onFocus={(e) => (e.target.style.borderColor = '#FF5722')}
+                    onFocus={(e) => (e.target.style.borderColor = '#D32F2F')}
                     onBlur={(e) => (e.target.style.borderColor = '#E8E8E8')}
                   />
                 </div>
@@ -127,7 +127,7 @@ const Contact = () => {
                     rows={5}
                     className="w-full px-4 py-3 rounded-xl border-2 bg-white focus:outline-none transition-colors resize-none"
                     style={{ borderColor: '#E8E8E8' }}
-                    onFocus={(e) => (e.target.style.borderColor = '#FF5722')}
+                    onFocus={(e) => (e.target.style.borderColor = '#D32F2F')}
                     onBlur={(e) => (e.target.style.borderColor = '#E8E8E8')}
                   />
                 </div>
@@ -135,7 +135,7 @@ const Contact = () => {
                 <button
                   type="submit"
                   className="w-full py-4 rounded-xl font-bold text-lg flex items-center justify-center gap-3 hover:scale-105 transition-transform"
-                  style={{ backgroundColor: '#FF5722', color: '#FFFFFF' }}
+                  style={{ backgroundColor: '#D32F2F', color: '#FFFFFF' }}
                 >
                   <Send size={20} />
                   Send Message
@@ -143,7 +143,7 @@ const Contact = () => {
               </form>
             ) : (
               <div className="bg-white rounded-3xl p-8 text-center shadow-xl">
-                <CheckCircle size={48} style={{ color: '#06D6A0' }} className="mx-auto mb-4" />
+                <CheckCircle size={48} style={{ color: '#D32F2F' }} className="mx-auto mb-4" />
                 <h4
                   className="text-2xl font-bold mb-2"
                   style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
@@ -166,7 +166,7 @@ const Contact = () => {
 
             <div className="bg-white rounded-3xl p-8 shadow-xl">
               <div className="flex justify-center mb-6">
-                <Calendar size={64} style={{ color: '#FF5722' }} />
+                <Calendar size={64} style={{ color: '#D32F2F' }} />
               </div>
 
               <p className="text-lg mb-6 text-center" style={{ color: '#636E72' }}>
@@ -177,7 +177,7 @@ const Contact = () => {
                 onClick={() => alert('Calendar integration placeholder - user will add Calendly/Cal.com')}
                 className="w-full py-4 rounded-xl font-bold text-lg hover:scale-105 transition-transform"
                 style={{
-                  backgroundColor: '#06D6A0',
+                  backgroundColor: '#D32F2F',
                   color: '#FFFFFF',
                 }}
               >

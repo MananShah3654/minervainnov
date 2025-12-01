@@ -10,30 +10,30 @@ const StakeholderTabs = () => {
       id: 'rd',
       label: "If you're an R&D Head",
       icon: Users,
-      pain: '\"I am supposed to innovate AND protect our IP AND keep up with what competitors are doing. With the same team. And half the budget.\"',
+      pain: '"I am supposed to innovate AND protect our IP AND keep up with what competitors are doing. With the same team. And half the budget."',
       solution:
-        "We become your extended intelligence team. You tell us what keeps you up at night, and we deliver focused, actionable intelligence in days, not months. No 200-page reports. Just clear answers.\n\nYou walk into leadership meetings armed with confidence, not anxiety.",
-      color: '#FF5722',
+        'We become your extended intelligence team. You tell us what keeps you up at night, and we deliver focused, actionable intelligence in days, not months. No 200-page reports. Just clear answers.\n\nYou walk into leadership meetings armed with confidence, not anxiety.',
+      color: '#D32F2F',
       image: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80',
     },
     {
       id: 'marketing',
       label: "If you're in Marketing",
       icon: TrendingUp,
-      pain: '\"I need to prove this product will work before we spend millions. But market research takes forever and costs a fortune.\"',
+      pain: '"I need to prove this product will work before we spend millions. But market research takes forever and costs a fortune."',
       solution:
-        'We give you the consumer insights and competitive intelligence you need to build an unbeatable business case. Fast. Affordable. Actionable.\\n\\nYou will walk into that budget meeting with data that says \"yes\" loud and clear.',
-      color: '#1E88E5',
+        'We give you the consumer insights and competitive intelligence you need to build an unbeatable business case. Fast. Affordable. Actionable.\n\nYou will walk into that budget meeting with data that says "yes" loud and clear.',
+      color: '#EF5350',
       image: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80',
     },
     {
       id: 'ceo',
       label: "If you're the CEO",
       icon: Award,
-      pain: '\"I do not have time for 100-slide decks. I need to know: What is the threat? What is the opportunity? What do we do next?\"',
+      pain: '"I do not have time for 100-slide decks. I need to know: What is the threat? What is the opportunity? What do we do next?"',
       solution:
-        "We cut through the noise and give you decision-ready intelligence. The kind that helps you move fast when your competitors are still reading reports.\n\nYou lead with clarity. Your team executes with confidence.",
-      color: '#06D6A0',
+        'We cut through the noise and give you decision-ready intelligence. The kind that helps you move fast when your competitors are still reading reports.\n\nYou lead with clarity. Your team executes with confidence.',
+      color: '#B71C1C',
       image: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=800&q=80',
     },
   ];
@@ -45,7 +45,7 @@ const StakeholderTabs = () => {
           className="text-4xl sm:text-5xl font-bold text-center mb-6"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          We get it. You are under <span style={{ color: '#FF5722' }}>pressure</span>.
+          We get it. You are under <span style={{ color: '#D32F2F' }}>pressure</span>.
         </h2>
         <p className="text-center text-xl mb-16" style={{ color: '#636E72' }}>
           Different roles, different nightmares. Here is how we help.
@@ -61,7 +61,7 @@ const StakeholderTabs = () => {
                   value={stakeholder.id}
                   className="data-[state=active]:bg-white data-[state=active]:shadow-lg rounded-2xl p-6 transition-all hover:scale-105"
                   style={{
-                    backgroundColor: activeTab === stakeholder.id ? '#FFFFFF' : '#F8F9FA',
+                    backgroundColor: activeTab === stakeholder.id ? '#FFFFFF' : '#FFF9F5',
                     border: activeTab === stakeholder.id ? `3px solid ${stakeholder.color}` : '3px solid transparent',
                   }}
                 >
