@@ -75,7 +75,7 @@ const CaseStudies = () => {
         },
         {
           title: 'What Changed',
-          content: 'The company now treats intelligence as a strategic weapon, not an afterthought. They've avoided 2 major market disruptions since.',
+          content: 'The company now treats intelligence as a strategic weapon, not an afterthought. They have avoided 2 major market disruptions since.',
         },
       ],
     },
