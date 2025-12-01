@@ -30,7 +30,7 @@ const StakeholderTabs = () => {
       id: 'ceo',
       label: "If you're the CEO",
       icon: Award,
-      pain: '"I don\'t have time for 100-slide decks. I need to know: What\'s the threat? What\'s the opportunity? What do we do next?"',
+      pain: '\"I do not have time for 100-slide decks. I need to know: What is the threat? What is the opportunity? What do we do next?\"',
       solution:
         "We cut through the noise and give you decision-ready intelligence. The kind that helps you move fast when your competitors are still reading reports.\n\nYou lead with clarity. Your team executes with confidence.",
       color: '#06D6A0',
