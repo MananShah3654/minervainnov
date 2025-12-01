@@ -17,7 +17,7 @@ const Testimonials = () => {
         "Before working with Minnerva, I was drowning in vendor pitches and 300-page reports. Now I get exactly what I need in days. They've become an extension of my team. I can't imagine going back to the old way.",
     },
     {
-      quote: "Finally, a research partner that gets that I don't have 3 months to wait for insights.",
+      quote: "Finally, a research partner that gets that I do not have 3 months to wait for insights.",
       name: 'Michael Rodriguez',
       role: 'VP Innovation',
       industry: 'Personal Care',
