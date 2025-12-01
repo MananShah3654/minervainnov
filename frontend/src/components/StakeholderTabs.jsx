@@ -45,7 +45,7 @@ const StakeholderTabs = () => {
           className="text-4xl sm:text-5xl font-bold text-center mb-6"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          We get it. You're under <span style={{ color: '#FF5722' }}>pressure</span>.
+          We get it. You are under <span style={{ color: '#FF5722' }}>pressure</span>.
         </h2>
         <p className="text-center text-xl mb-16" style={{ color: '#636E72' }}>
           Different roles, different nightmares. Here's how we help.
