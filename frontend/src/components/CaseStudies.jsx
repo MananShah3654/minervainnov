@@ -27,7 +27,7 @@ const CaseStudies = () => {
         },
         {
           title: 'What Changed',
-          content: 'The R&D team now runs quarterly intelligence sprints with us. They're no longer reactive—they're ahead of the curve.',
+          content: 'The R&D team now runs quarterly intelligence sprints with us. They are no longer reactive - they are ahead of the curve.',
         },
       ],
     },
