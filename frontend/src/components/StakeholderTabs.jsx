@@ -48,7 +48,7 @@ const StakeholderTabs = () => {
           We get it. You are under <span style={{ color: '#FF5722' }}>pressure</span>.
         </h2>
         <p className="text-center text-xl mb-16" style={{ color: '#636E72' }}>
-          Different roles, different nightmares. Here's how we help.
+          Different roles, different nightmares. Here is how we help.
         </p>
 
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
