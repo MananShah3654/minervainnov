@@ -39,7 +39,7 @@ const DemoForm = () => {
               className="text-4xl sm:text-5xl font-bold text-center mb-6"
               style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
             >
-              Try us. <span style={{ color: '#D32F2F' }}>No commitment</span>.
+              Try us. <span style={{ color: '#BE2026' }}>No commitment</span>.
             </h2>
             <p className="text-center text-xl mb-12" style={{ color: '#636E72' }}>
               Drop your question + email, we'll send you the answer within 24 hours.
@@ -59,7 +59,7 @@ const DemoForm = () => {
                     required
                     className="w-full px-4 py-3 rounded-xl border-2 focus:outline-none focus:border-current transition-colors"
                     style={{ borderColor: '#E8E8E8' }}
-                    onFocus={(e) => (e.target.style.borderColor = '#D32F2F')}
+                    onFocus={(e) => (e.target.style.borderColor = '#BE2026')}
                     onBlur={(e) => (e.target.style.borderColor = '#E8E8E8')}
                   />
                 </div>
@@ -75,7 +75,7 @@ const DemoForm = () => {
                     required
                     className="w-full px-4 py-3 rounded-xl border-2 focus:outline-none transition-colors"
                     style={{ borderColor: '#E8E8E8' }}
-                    onFocus={(e) => (e.target.style.borderColor = '#D32F2F')}
+                    onFocus={(e) => (e.target.style.borderColor = '#BE2026')}
                     onBlur={(e) => (e.target.style.borderColor = '#E8E8E8')}
                   />
                 </div>
@@ -93,7 +93,7 @@ const DemoForm = () => {
                   required
                   className="w-full px-4 py-3 rounded-xl border-2 focus:outline-none transition-colors"
                   style={{ borderColor: '#E8E8E8' }}
-                  onFocus={(e) => (e.target.style.borderColor = '#D32F2F')}
+                  onFocus={(e) => (e.target.style.borderColor = '#BE2026')}
                   onBlur={(e) => (e.target.style.borderColor = '#E8E8E8')}
                 />
               </div>
@@ -110,7 +110,7 @@ const DemoForm = () => {
                   rows={5}
                   className="w-full px-4 py-3 rounded-xl border-2 focus:outline-none transition-colors resize-none"
                   style={{ borderColor: '#E8E8E8' }}
-                  onFocus={(e) => (e.target.style.borderColor = '#D32F2F')}
+                  onFocus={(e) => (e.target.style.borderColor = '#BE2026')}
                   onBlur={(e) => (e.target.style.borderColor = '#E8E8E8')}
                   placeholder="What keeps you up at night? What do you need to know?"
                 />
@@ -119,7 +119,7 @@ const DemoForm = () => {
               <button
                 type="submit"
                 className="w-full py-4 rounded-xl font-bold text-lg flex items-center justify-center gap-3 hover:scale-105 transition-transform"
-                style={{ backgroundColor: '#D32F2F', color: '#FFFFFF' }}
+                style={{ backgroundColor: '#BE2026', color: '#FFFFFF' }}
               >
                 <Send size={20} />
                 Send My Question
@@ -133,7 +133,7 @@ const DemoForm = () => {
         ) : (
           <div className="bg-white rounded-3xl p-12 text-center shadow-xl">
             <div className="flex justify-center mb-6">
-              <CheckCircle size={64} style={{ color: '#D32F2F' }} />
+              <CheckCircle size={64} style={{ color: '#BE2026' }} />
             </div>
             <h3
               className="text-3xl font-bold mb-4"
@@ -144,7 +144,7 @@ const DemoForm = () => {
             <p className="text-lg mb-2" style={{ color: '#636E72' }}>
               We've sent you a confirmation email. Our team is already working on your answer.
             </p>
-            <p className="text-lg font-semibold" style={{ color: '#D32F2F' }}>
+            <p className="text-lg font-semibold" style={{ color: '#BE2026' }}>
               Expect to hear from us within 24 hours.
             </p>
           </div>

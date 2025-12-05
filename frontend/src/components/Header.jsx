@@ -1,17 +1,17 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  // useEffect(() => {
+  //   const handleScroll = () => {
+  //     setIsScrolled(window.scrollY > 50);
+  //   };
+  //   window.addEventListener('scroll', handleScroll);
+  //   return () => window.removeEventListener('scroll', handleScroll);
+  // }, []);
 
   const navItems = [
     { label: 'Case Studies', href: '#case-studies' },
@@ -53,7 +53,7 @@ const Header = () => {
               href="#demo"
               className="px-6 py-2 rounded-full font-semibold transition-all hover:scale-105"
               style={{
-                backgroundColor: '#D32F2F',
+                backgroundColor: '#BE2026',
                 color: '#FFFFFF',
               }}
             >
@@ -89,7 +89,7 @@ const Header = () => {
               href="#demo"
               className="block text-center px-6 py-2 rounded-full font-semibold"
               style={{
-                backgroundColor: '#D32F2F',
+                backgroundColor: '#BE2026',
                 color: '#FFFFFF',
               }}
               onClick={() => setIsMobileMenuOpen(false)}

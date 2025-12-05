@@ -10,7 +10,7 @@ const CaseStudies = () => {
     {
       id: 1,
       title: 'What happens when a No-nonsense Global Director needs to protect her turf (with speed)?',
-      color: '#D32F2F',
+      color: '#BE2026',
       collageBg: '#FFB74D',
       rotation: -8,
       slides: [
@@ -135,7 +135,7 @@ const CaseStudies = () => {
           className="text-4xl sm:text-5xl font-bold text-center mb-16"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          Stories that <span style={{ color: '#D32F2F' }}>matter</span>
+          Stories that <span style={{ color: '#BE2026' }}>matter</span>
         </h2>
 
         {/* Innocent-style collage grid */}

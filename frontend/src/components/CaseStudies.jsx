@@ -10,7 +10,7 @@ const CaseStudies = () => {
     {
       id: 1,
       title: 'What happens when a No-nonsense Global Director needs to protect her turf (with speed)?',
-      color: '#D32F2F',
+      color: '#BE2026',
       bgColor: '#FFEBEE',
       image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80',
       rotation: -4,
@@ -149,10 +149,10 @@ const CaseStudies = () => {
 
       <div className="max-w-7xl mx-auto relative z-10">
         <h2
-          className="text-4xl sm:text-5xl font-bold text-center mb-16"
-          style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
+          className="text-4xl sm:text-5xl text-black font-bold text-center mb-16"
+          style={{ fontFamily: 'Space Grotesk' }}
         >
-          Stories that <span style={{ color: '#D32F2F' }}>matter</span>
+          Stories that <span className='bg-gradient-to-r from-[#EE2524] via-[#BE2026] to-black bg-clip-text text-transparent'>matter</span>
         </h2>
 
         {/* Innocent-style collage grid with photos */}
@@ -163,12 +163,12 @@ const CaseStudies = () => {
               className={`relative ${
                 index === 1 ? 'md:col-span-5' : 'md:col-span-7'
               }`}
-              style={{
-                transform: `rotate(${study.rotation}deg)`,
-                transition: 'transform 0.3s ease',
-              }}
-              onMouseEnter={(e) => (e.currentTarget.style.transform = 'rotate(0deg) scale(1.05)')}
-              onMouseLeave={(e) => (e.currentTarget.style.transform = `rotate(${study.rotation}deg)`)}
+              // style={{
+              //   transform: `rotate(${study.rotation}deg)`,
+              //   transition: 'transform 0.3s ease',
+              // }}
+              // onMouseEnter={(e) => (e.currentTarget.style.transform = 'rotate(0deg) scale(1.05)')}
+              // onMouseLeave={(e) => (e.currentTarget.style.transform = `rotate(${study.rotation}deg)`)}
             >
               <div
                 className="card-interactive rounded-3xl overflow-hidden cursor-pointer relative shadow-lg"

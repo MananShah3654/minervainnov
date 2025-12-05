@@ -56,7 +56,7 @@ const Footer = () => {
               <a
                 href="#"
                 className="p-3 rounded-full hover:scale-110 transition-transform"
-                style={{ backgroundColor: '#D32F2F' }}
+                style={{ backgroundColor: '#BE2026' }}
               >
                 <Linkedin size={20} />
               </a>

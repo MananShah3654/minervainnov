@@ -12,7 +12,7 @@ const AboutServices = () => {
       subtitle: 'Know exactly what has been claimed - and what is still open.',
       description:
         'Comprehensive patent analysis that reveals white space opportunities and competitor strategies. We map the competitive IP landscape so you can innovate with confidence and avoid costly conflicts.',
-      color: '#D32F2F',
+      color: '#BE2026',
     },
     {
       id: 2,
@@ -47,7 +47,7 @@ const AboutServices = () => {
     {
       title: 'Speed without Compromise',
       description: 'Days, not months. Without sacrificing depth or accuracy.',
-      color: '#D32F2F',
+      color: '#BE2026',
     },
     {
       title: 'Decision-Ready, Not Data Dumps',
@@ -71,7 +71,7 @@ const AboutServices = () => {
             style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
           >
             "We don't do market research. We help FMCG leaders make faster, smarter decisions in a world that{' '}
-            <span style={{ color: '#D32F2F' }}>will not wait</span>."
+            <span style={{ color: '#BE2026' }}>will not wait</span>."
           </blockquote>
         </div>
 
@@ -80,7 +80,7 @@ const AboutServices = () => {
           className="text-4xl sm:text-5xl font-bold text-center mb-16"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          Why teams <span style={{ color: '#D32F2F' }}>choose us</span>
+          Why teams <span style={{ color: '#BE2026' }}>choose us</span>
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
@@ -114,7 +114,7 @@ const AboutServices = () => {
           className="text-4xl sm:text-5xl font-bold text-center mb-16"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          What we <span style={{ color: '#D32F2F' }}>do</span>
+          What we <span style={{ color: '#BE2026' }}>do</span>
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
