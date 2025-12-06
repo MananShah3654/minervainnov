@@ -43,7 +43,7 @@ const Hero = () => {
   return (
     <section id="hero" className="lg:min-h-screen flex items-center justify-center overflow-hidden">
       {/* Collage elements (Innocent style) - more prominent
-      BE2026
+      #BE2026
       style={{ backgroundColor: '#FFF9F5' }} */}
       {/* <div
         className="collage-block"
