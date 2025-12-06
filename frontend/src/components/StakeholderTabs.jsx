@@ -13,7 +13,7 @@ const StakeholderTabs = () => {
       pain: '"I am supposed to innovate AND protect our IP AND keep up with what competitors are doing. With the same team. And half the budget."',
       solution:
         'We become your extended intelligence team. You tell us what keeps you up at night, and we deliver focused, actionable intelligence in days, not months. No 200-page reports. Just clear answers.\n\nYou walk into leadership meetings armed with confidence, not anxiety.',
-      color: '#D32F2F',
+      color: '#BE2026',
       image: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80',
     },
     {
@@ -45,7 +45,7 @@ const StakeholderTabs = () => {
           className="text-4xl sm:text-5xl font-bold text-center mb-6"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          We get it. You are under <span style={{ color: '#D32F2F' }}>pressure</span>.
+          We get it. You are under <span style={{ color: '#BE2026' }}>pressure</span>.
         </h2>
         <p className="text-center text-xl mb-16" style={{ color: '#636E72' }}>
           Different roles, different nightmares. Here is how we help.

@@ -33,7 +33,7 @@ const TheDifference = () => {
           className="text-4xl sm:text-5xl font-bold text-center mb-6"
           style={{ color: '#2D3436', fontFamily: 'Space Grotesk' }}
         >
-          The <span style={{ color: '#D32F2F' }}>Minnerva</span> difference
+          The <span style={{ color: '#BE2026' }}>Minnerva</span> difference
         </h2>
         <p className="text-center text-2xl mb-16" style={{ color: '#636E72' }}>
           Less noise. More signal. Way faster.
@@ -74,7 +74,7 @@ const TheDifference = () => {
           {/* Minnerva Way (Right Side) */}
           <div
             className="absolute inset-0 flex flex-col items-center justify-center p-12"
-            style={{ backgroundColor: '#D32F2F' }}
+            style={{ backgroundColor: '#BE2026' }}
           >
             <h3 className="text-4xl font-bold mb-8 text-white" style={{ fontFamily: 'Space Grotesk' }}>
               Minnerva Way
